@@ -1,0 +1,9 @@
+compound,smiles
+Acetaminophen,CC(=O)Nc1ccc(O)cc1
+Benzocaine,CCOC(=O)c1ccc(N)cc1
+Ibuprofen,C(C)Cc1ccc(cc1)C(C)C(O)=O
+Indomethacin,COc1ccc2n(c(C)c(CC(O)=O)c2c1)C(=O)c3ccc(Cl)cc3
+Ketoprofen,CC(C(O)=O)c1cccc(c1)C(=O)c2ccccc2
+Lidocaine hydrochloride monohydrate,O.[Cl-].CC[NH+](CC)CC(=O)Nc1c(C)cccc1C
+Niacinamide,NC(=O)c1cccnc1
+Phenacetin,CCOc1ccc(NC(C)=O)cc1
